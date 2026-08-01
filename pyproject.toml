@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools==80.10.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heart-ts"
+version = "0.1.0"
+description = "History Evidence-guided Adaptive Reliable Time-series forecasting"
+requires-python = ">=3.10"
+dependencies = [
+  "torch==2.10.0",
+  "numpy==2.3.5",
+  "pandas==3.0.2",
+  "scikit-learn==1.8.0",
+  "PyYAML==6.0.3",
+  "einops==0.8.1",
+  "reformer-pytorch==1.4.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["data*", "models*", "heart*", "synthetic*", "interventions*", "baselines*", "evaluation*"]
+exclude = ["third_party*"]

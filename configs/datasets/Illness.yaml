@@ -1,0 +1,9 @@
+name: Illness
+file: illness.csv
+file_aliases: [national_illness.csv]
+date_column: date
+columns: all
+frequency: w
+lookback: 36
+horizons: [24, 36, 48, 60]
+split: {train: 0.7, val: 0.1, test: 0.2}

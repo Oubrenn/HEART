@@ -1,0 +1,9 @@
+name: ETTm1
+file: ETTm1.csv
+date_column: date
+columns: all
+frequency: 15min
+lookback: 96
+horizons: [96, 192, 336, 720]
+split: {train: 0.6, val: 0.2, test: 0.2}
+

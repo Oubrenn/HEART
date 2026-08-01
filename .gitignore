@@ -1,0 +1,42 @@
+# Publish allowlist: ignore everything unless explicitly included below.
+*
+
+# Repository metadata and dependencies.
+!/.gitignore
+!/.gitmodules
+!/requirements.txt
+!/pyproject.toml
+
+# Core command-line entry points and runtime modules at repository root.
+!/*.py
+
+# Core Python packages.
+!/heart/
+!/heart/*.py
+!/models/
+!/models/*.py
+!/data/
+!/data/*.py
+!/evaluation/
+!/evaluation/*.py
+!/interventions/
+!/interventions/*.py
+!/baselines/
+!/baselines/*.py
+!/synthetic/
+!/synthetic/*.py
+
+# Configuration files.
+!/configs/
+!/configs/*.yaml
+!/configs/*/
+!/configs/*/*.yaml
+
+# Tests.
+!/tests/
+!/tests/*.py
+
+# Pinned model backbone is recorded as a Git submodule, not copied here.
+!/third_party/
+!/third_party/Time-Series-Library/
+

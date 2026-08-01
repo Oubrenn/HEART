@@ -1,0 +1,9 @@
+name: Weather
+file: weather.csv
+date_column: date
+columns: all
+frequency: 10min
+lookback: 96
+horizons: [96, 192, 336, 720]
+split: {train: 0.7, val: 0.1, test: 0.2}
+

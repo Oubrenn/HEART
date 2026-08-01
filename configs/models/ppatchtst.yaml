@@ -1,0 +1,12 @@
+name: probabilistic_patchtst
+d_model: 128
+n_heads: 8
+e_layers: 3
+d_ff: 256
+factor: 1
+dropout: 0.1
+activation: gelu
+patch_len: 16
+stride: 8
+min_scale: 1.0e-4
+

@@ -1,0 +1,31 @@
+model:
+  primary: probabilistic_dlinear
+  validation_backbones: [probabilistic_itransformer, probabilistic_patchtst]
+probabilistic_head:
+  distribution: gaussian
+  min_scale: 1.0e-4
+  primary_score: nll
+  robustness_score: crps
+online:
+  challenger_window: 336
+  reference_window: 336
+  update_steps: 1
+  learning_rate: 1.0e-4
+  update_after_scoring: true
+evidence:
+  windows_relative_to_L: [0.25, 0.5, 1.0, 2.0]
+  alpha: 0.05
+  clipping_quantile: 0.995
+  require_window_agreement: true
+  min_samples: 8
+action:
+  trust_output: deployed
+  revise_output: challenger
+  abstain_output: reference
+  monitor_output: deployed
+  widen_factor: 2.0
+evaluation:
+  real_seeds: [42, 43, 44]
+  intervention_seeds: [42, 43, 44, 45, 46]
+  bootstrap_unit: stream_or_dataset
+

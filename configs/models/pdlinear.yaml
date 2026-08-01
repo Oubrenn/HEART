@@ -1,0 +1,5 @@
+name: probabilistic_dlinear
+individual: false
+moving_avg: 25
+min_scale: 1.0e-4
+

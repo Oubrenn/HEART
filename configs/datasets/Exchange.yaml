@@ -1,0 +1,9 @@
+name: Exchange
+file: exchange_rate.csv
+date_column: date
+columns: all
+frequency: d
+lookback: 96
+horizons: [96, 192, 336, 720]
+split: {train: 0.7, val: 0.1, test: 0.2}
+
